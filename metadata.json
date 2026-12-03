@@ -1,0 +1,6 @@
+{
+  "name": "Cricket Champions 3D",
+  "description": "Realistic 3D cricket simulator featuring lifelike sculpted human players, analog joystick aiming, and full stadium match modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
